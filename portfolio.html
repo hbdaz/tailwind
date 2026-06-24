@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Gobey — Portfolio</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+
+  <!-- header / navbar -->
+  <header class="bg-gray-900 text-white sticky top-0 z-50 shadow-md">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <!-- name -->
+      <a href="#" class="text-xl font-bold tracking-wide text-emerald-400">
+        David Gobey
+      </a>
+
+      <!-- nav links -->
+      <nav class="flex gap-6 text-sm font-medium">
+        <a href="#home" class="hover:text-emerald-400 transition">Home</a>
+        <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+        <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- hero section -->
+  <section
+    id="home"
+    class="bg-gray-900 text-white min-h-screen flex items-center justify-center text-center px-6"
+    style="background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+           url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400');
+           background-size: cover; background-position: center;">
+
+    <div class="max-w-2xl">
+      <p class="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-4">
+        Junior Developer
+      </p>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        Hi, I'm David.<br>I build web things.
+      </h1>
+      <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+        Passionate about Python, Django and clean interfaces.
+        Based in Abidjan, Côte d'Ivoire.
+      </p>
+      <a href="#projects"
+         class="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-3 rounded transition">
+        See My Work
+      </a>
+    </div>
+
+  </section>
+
+
+  <!-- skills section -->
+  <section id="skills" class="py-20 px-6 bg-white">
+    <div class="max-w-5xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-3">Skills</h2>
+      <div class="w-12 h-1 bg-emerald-500 mx-auto mb-12 rounded"></div>
+
+      <!-- flex grid of skill badges -->
+      <div class="flex flex-wrap justify-center gap-4">
+
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          Python
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          Django
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          JavaScript
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          PHP
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          MySQL
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          HTML / CSS
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          Bootstrap
+        </span>
+        <span class="bg-gray-100 text-gray-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          Git
+        </span>
+        <span class="bg-emerald-100 text-emerald-700 px-5 py-2 rounded-full text-sm font-semibold shadow-sm">
+          Data Analysis (IBM)
+        </span>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- projects section -->
+  <section id="projects" class="py-20 px-6 bg-gray-50">
+    <div class="max-w-5xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-3">Projects</h2>
+      <div class="w-12 h-1 bg-emerald-500 mx-auto mb-12 rounded"></div>
+
+      <!-- 3-column grid on md+ -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- project card 1 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+          <img
+            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600"
+            alt="Health Insurance Platform"
+            class="w-full h-44 object-cover">
+          <div class="p-5">
+            <span class="text-xs font-bold text-emerald-600 uppercase tracking-wide">
+              Django · Python · MySQL
+            </span>
+            <h3 class="text-lg font-bold text-gray-900 mt-2 mb-2">
+              Health Insurance Platform
+            </h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Web app built at Vitalis Santé for managing policyholders,
+              contracts and appointments.
+            </p>
+          </div>
+        </div>
+
+        <!-- project card 2 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+          <img
+            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600"
+            alt="Portfolio Website"
+            class="w-full h-44 object-cover">
+          <div class="p-5">
+            <span class="text-xs font-bold text-emerald-600 uppercase tracking-wide">
+              HTML · CSS · Bootstrap
+            </span>
+            <h3 class="text-lg font-bold text-gray-900 mt-2 mb-2">
+              Personal Portfolio
+            </h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              This portfolio website built during GOMYCODE bootcamp,
+              fully responsive on all devices.
+            </p>
+          </div>
+        </div>
+
+        <!-- project card 3 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg transition">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+            alt="Data Analysis"
+            class="w-full h-44 object-cover">
+          <div class="p-5">
+            <span class="text-xs font-bold text-emerald-600 uppercase tracking-wide">
+              Python · Pandas · IBM
+            </span>
+            <h3 class="text-lg font-bold text-gray-900 mt-2 mb-2">
+              Data Analysis Projects
+            </h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Data exploration and visualization projects done as part of
+              the IBM Data Analyst Certificate.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- contact form -->
+  <section id="contact" class="py-20 px-6 bg-gray-900 text-white">
+    <div class="max-w-xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center mb-3">Contact</h2>
+      <div class="w-12 h-1 bg-emerald-500 mx-auto mb-10 rounded"></div>
+
+      <form class="flex flex-col gap-5">
+
+        <div>
+          <label for="name" class="block text-sm font-semibold text-emerald-400 mb-1 uppercase tracking-wide">
+            Name
+          </label>
+          <input
+            type="text" id="name"
+            placeholder="Your name"
+            class="w-full bg-gray-800 border border-gray-700 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-emerald-500">
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-semibold text-emerald-400 mb-1 uppercase tracking-wide">
+            Email
+          </label>
+          <input
+            type="email" id="email"
+            placeholder="your@email.com"
+            class="w-full bg-gray-800 border border-gray-700 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-emerald-500">
+        </div>
+
+        <div>
+          <label for="msg" class="block text-sm font-semibold text-emerald-400 mb-1 uppercase tracking-wide">
+            Message
+          </label>
+          <textarea
+            id="msg" rows="5"
+            placeholder="Your message..."
+            class="w-full bg-gray-800 border border-gray-700 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-emerald-500"></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-8 rounded-lg transition self-center">
+          Send Message
+        </button>
+
+      </form>
+    </div>
+  </section>
+
+
+  <!-- footer -->
+  <footer class="bg-gray-950 text-gray-500 py-8 text-center text-sm">
+    <div class="flex justify-center gap-6 mb-4 text-xl">
+      <a href="#" class="hover:text-emerald-400 transition">
+        <!-- GitHub icon using Unicode -->
+        &#xf113;
+      </a>
+      <!-- social icons as simple text links -->
+      <a href="#" class="hover:text-emerald-400 transition text-base font-semibold">GitHub</a>
+      <a href="#" class="hover:text-emerald-400 transition text-base font-semibold">LinkedIn</a>
+      <a href="#" class="hover:text-emerald-400 transition text-base font-semibold">Twitter</a>
+    </div>
+    <p> David Gobey. All rights reserved.</p>
+  </footer>
+
+
+</body>
+</html>
